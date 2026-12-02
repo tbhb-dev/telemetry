@@ -26,5 +26,5 @@ _.path = [".bazel_env/bin"]
 [tools]
 # bazelisk runs the Bazel gates, and prek runs the commit hooks. The
 # hooks' lint tools come from Bazel's pins in .bazel_env/bin.
-bazelisk = "1.30.0"
-prek = "0.5.11"
+bazelisk = "1.31.0"
+prek = "0.5.12"
